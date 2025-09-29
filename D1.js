@@ -3,7 +3,7 @@ REGOLE
 - Tutte le risposte devono essere scritte in JavaScript
 - Puoi usare Google / StackOverflow ma solo quanto ritieni di aver bisogno di qualcosa che non è stato spiegato a lezione
 - Puoi testare il tuo codice in un file separato, o de-commentando un esercizio alla volta
-- Per visualizzare l'output, lancia il file HTML a cui è collegato e apri la console dagli strumenti di sviluppo del browser. 
+- Per visualizzare l'output, lancia il file HTML a cui è collegato e apri la console dagli strumenti di sviluppo del browser.
 - Utilizza dei console.log() per testare le tue variabili e/o i risultati delle espressioni che stai creando.
 */
 
@@ -12,24 +12,36 @@ REGOLE
 */
 
 /* SCRIVI QUI LA TUA RISPOSTA */
+/* In javascript ci sono diversi tipi di contenitori di informazioni, possono contenere numeri, lettere, un semplice si o no, ma anche un segreto o il  vuoto totale.
+let nameString = "hello im a string" //come ad esempio questo contenitore nominato nameString ora contiene al suo intrno la frase "hello im a string"
+let myNumber = 333445566777 // invece qui abbiamo il mio numero telefonico, contiene solo ed esclusivamente numeri
+let numberButString = "3344455666677" //ora questo e' un numero o una stringa? eh si e' proprio una stringa, poiche e' contenuta in apici ogni cosa al suo interno e' considerata da js stringa
+let wannaPlay = true // questo e' un esempio di boolean, al suo interno ci puo essere solo o vero o falso, difficile sbagliarsi
+*/
 
 /* ESERCIZIO 2
  Crea una variable chiamata "myName" e assegna ad essa il tuo nome, sotto forma di stringa.
 */
 
 /* SCRIVI QUI LA TUA RISPOSTA */
+let myName;
+
+myName = "Gianfranco";
 
 /* ESERCIZIO 3
  Scrivi il codice necessario ad effettuare un addizione (una somma) dei numeri 12 e 20.
 */
-
 /* SCRIVI QUI LA TUA RISPOSTA */
+
+let sum = 12 + 20;
+console.log(sum);
 
 /* ESERCIZIO 4
  Crea una variable di nome "x" e assegna ad essa il numero 12.
 */
 
 /* SCRIVI QUI LA TUA RISPOSTA */
+let x = 12;
 
 /* ESERCIZIO 5
   Riassegna un nuovo valore alla variabile "myName" già esistente: il tuo cognome.
@@ -37,13 +49,18 @@ REGOLE
 */
 
 /* SCRIVI QUI LA TUA RISPOSTA */
+myName = "luca";
+
+///const mySurname;
+//mySurname = "luca";
+//mySurname = "gianpiero";
 
 /* ESERCIZIO 6
  Esegui una sottrazione tra i numeri 4 e la variable "x" appena dichiarata (che contiene il numero 12).
 */
 
 /* SCRIVI QUI LA TUA RISPOSTA */
-
+y = x - 4;
 /* ESERCIZIO 7
  Crea due variabili: "name1" e "name2". Assegna a name1 la stringa "john", e assegna a name2 la stringa "John" (con la J maiuscola!).
  Verifica che name1 sia diversa da name2 (suggerimento: è la stessa cosa di verificare che la loro uguaglianza sia falsa).
@@ -51,3 +68,12 @@ REGOLE
 */
 
 /* SCRIVI QUI LA TUA RISPOSTA */
+
+let name1 = "john";
+let name2 = "John";
+
+let isTrue = name1 === name2;
+
+console.log(isTrue);
+
+console.log(!isTrue);
